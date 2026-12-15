@@ -24,7 +24,7 @@ function choices() {
   <button class="btn alt" onclick="window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(orderText()),'_blank')">WhatsApp DM</button></div>
   <button class="btn full" onclick="showForm()">Order through the website</button>`;
 }
-function form() {
+function showForm() {
   document.getElementById("oc").innerHTML = `<form onsubmit="submitOrder(event)"><label class="f">Full name</label><input class="i" id="on" required value="${esc(user.displayName || "")}">
   <label class="f">Mobile number</label><input class="i" id="op" type="tel" required pattern="01[0-9]{9}" placeholder="01XXXXXXXXX">
   <label class="f">Full address</label><textarea class="i" id="oa" rows="3" required></textarea>
