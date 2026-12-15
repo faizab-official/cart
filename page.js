@@ -22,7 +22,7 @@ function choices() {
   document.getElementById("oc").innerHTML = `<p class="lbl" style="margin-top:14px">How would you like to order?</p><div class="dm">
   <button class="btn alt" onclick="copyThen(IG)">Instagram DM</button><button class="btn alt" onclick="copyThen(FB)">Facebook DM</button>
   <button class="btn alt" onclick="window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(orderText()),'_blank')">WhatsApp DM</button></div>
-  <button class="btn full" onclick="form()">Order through the website</button>`;
+  <button class="btn full" onclick="showForm()">Order through the website</button>`;
 }
 function form() {
   document.getElementById("oc").innerHTML = `<form onsubmit="submitOrder(event)"><label class="f">Full name</label><input class="i" id="on" required value="${esc(user.displayName || "")}">
